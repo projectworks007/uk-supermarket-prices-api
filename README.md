@@ -118,11 +118,11 @@ Per store:
 | Plan | Price | Calls per month |
 | --- | --- | --- |
 | Basic | free | 50 |
-| Pro | $9.99 | 1,000 |
-| Ultra | $29.99 | 3,000 |
-| Mega | $99.99 | 10,000 |
+| Pro | $9.99 | 2,500 |
+| Ultra | $29.99 | 7,500 |
+| Mega | $99.99 | 20,000 |
 
-Figures as shown on the [pricing page](https://rapidapi.com/highbrowfame/api/uk-supermarket-prices-tesco-sainsburys-asda-morrisons/pricing) on 15 November 2026; the pricing page always has the current ones.
+Figures as shown on the [pricing page](https://rapidapi.com/highbrowfame/api/uk-supermarket-prices-tesco-sainsburys-asda-morrisons/pricing) on 7 December 2026; the pricing page always has the current ones.
 
 ## Other countries
 
