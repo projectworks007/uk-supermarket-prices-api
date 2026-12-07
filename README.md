@@ -1,6 +1,6 @@
 # UK Supermarket Prices API: Tesco, Sainsbury's, Asda and Morrisons
 
-Live UK grocery prices as clean JSON. Search **Tesco, Sainsbury's, Asda and Morrisons** by keyword and get the product name, price, was-price, offer text, unit price, pack size, image and link, in GBP. One API, one key, the same fields for every store.
+Live UK grocery prices as clean JSON. Search **Tesco, Sainsbury's, Asda and Morrisons** by keyword and get the product name, price, was-price, offer text, unit price, pack size, image and link, in GBP. One API, one key, the same fields for every store. The same key also covers ALDI UK, Lidl and Argos.
 
 **[Get a free key on RapidAPI (50 calls a month)](https://rapidapi.com/highbrowfame/api/uk-supermarket-prices-tesco-sainsburys-asda-morrisons)** and run the examples below in two minutes.
 
@@ -19,7 +19,7 @@ curl --get "https://uk-supermarket-prices-tesco-sainsburys-asda-morrisons.p.rapi
 
 | Parameter | Required | Meaning |
 | --- | --- | --- |
-| `store` | yes | `tesco`, `sainsburys`, `asda` or `morrisons` |
+| `store` | yes | `tesco`, `sainsburys`, `asda`, `morrisons`, `aldi`, `lidl` or `argos` |
 | `query` | yes | What you would type into the store's search box, e.g. `baked beans` |
 | `limit` | no | Maximum products, 1 to 50 (default 20) |
 | `onlySpecials` | no | `true` returns only products on offer |
