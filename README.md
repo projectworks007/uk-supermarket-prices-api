@@ -129,6 +129,11 @@ Figures as shown on the [pricing page](https://rapidapi.com/highbrowfame/api/uk-
 - **Australia**: [Australian Supermarket Prices API: Coles, Woolworths, ALDI](https://rapidapi.com/highbrowfame/api/australian-supermarket-prices-api-coles-woolworths-aldi), with [code examples](https://github.com/projectworks007/australian-supermarket-prices-api)
 - **New Zealand**: [New Zealand Supermarket Prices API: Woolworths (Countdown)](https://rapidapi.com/highbrowfame/api/new-zealand-supermarket-prices-api-woolworths-countdown)
 
+## Guides
+
+- [Find offers on your shopping list at Tesco, Sainsbury's, Asda and ALDI](https://projectworks007.github.io/grocery-prices-api/uk-supermarket-offers-shopping-list-python.html): a Python offer finder, with real output
+- [Every store, field by field](https://projectworks007.github.io/grocery-prices-api/): a page per supermarket with a real answer and code
+
 ## FAQ
 
 **Do I need an account with the supermarkets?** No. One RapidAPI key covers all four stores.
